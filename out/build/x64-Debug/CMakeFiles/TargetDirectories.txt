@@ -1,0 +1,9 @@
+C:/с++/Testing basic doubly-linked list functions/out/build/x64-Debug/CMakeFiles/demoVendorCatch2.dir
+C:/с++/Testing basic doubly-linked list functions/out/build/x64-Debug/CMakeFiles/edit_cache.dir
+C:/с++/Testing basic doubly-linked list functions/out/build/x64-Debug/CMakeFiles/rebuild_cache.dir
+C:/с++/Testing basic doubly-linked list functions/out/build/x64-Debug/catch2/CMakeFiles/edit_cache.dir
+C:/с++/Testing basic doubly-linked list functions/out/build/x64-Debug/catch2/CMakeFiles/rebuild_cache.dir
+C:/с++/Testing basic doubly-linked list functions/out/build/x64-Debug/catch2/src/CMakeFiles/Catch2.dir
+C:/с++/Testing basic doubly-linked list functions/out/build/x64-Debug/catch2/src/CMakeFiles/Catch2WithMain.dir
+C:/с++/Testing basic doubly-linked list functions/out/build/x64-Debug/catch2/src/CMakeFiles/edit_cache.dir
+C:/с++/Testing basic doubly-linked list functions/out/build/x64-Debug/catch2/src/CMakeFiles/rebuild_cache.dir

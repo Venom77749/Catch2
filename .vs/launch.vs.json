@@ -1,0 +1,12 @@
+{
+  "version": "0.2.1",
+  "defaults": {},
+  "configurations": [
+    {
+      "type": "default",
+      "project": "CMakeLists.txt",
+      "projectTarget": "demoVendorCatch2.exe",
+      "name": "demoVendorCatch2.exe"
+    }
+  ]
+}

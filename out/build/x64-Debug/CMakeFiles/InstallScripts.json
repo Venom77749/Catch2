@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/\u0441++/Testing basic doubly-linked list functions/out/build/x64-Debug/cmake_install.cmake",
+		"C:/\u0441++/Testing basic doubly-linked list functions/out/build/x64-Debug/catch2/cmake_install.cmake",
+		"C:/\u0441++/Testing basic doubly-linked list functions/out/build/x64-Debug/catch2/src/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
